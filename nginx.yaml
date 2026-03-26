@@ -1,0 +1,8 @@
+- name: Deploy NGINX on anycast worker nodes
+  hosts: nodes
+  remote_user: ubuntu
+  become: true
+  gather_facts: yes
+  roles:
+    - role: nginx
+      tags: nginx

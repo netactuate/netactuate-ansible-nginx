@@ -1,0 +1,9 @@
+---
+# Reuse the same inventory from your ansible-bgp-bird2 deployment.
+# Nodes must already be provisioned and BGP configured.
+
+ansible_ssh_extra_args: '-o StrictHostKeyChecking=no -o ServerAliveInterval=30 -o ServerAliveCountMax=10'
+
+# NGINX configuration
+nginx_port: 80
+nginx_worker_processes: auto
